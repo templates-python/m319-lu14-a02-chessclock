@@ -1,7 +1,7 @@
 """Simulates a chess clock."""
 
+# TODO: define and implement the function chessclock()
 
-# TODO implement the chessclock()-function
 
 if __name__ == '__main__':
     chessclock()

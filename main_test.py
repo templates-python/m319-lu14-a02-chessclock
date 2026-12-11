@@ -1,11 +1,9 @@
-"""Unit tests for the module main."""
+"""Unit tests for the chess clock."""
 
-
-# The test only checks if the function exists, not if it works correctly.
 
 def test_chessclock_exists():
     """
-    Tests chessclock exists.
+    The function chessclock exists. The test does not check if it works correctly.
     """
-    from main import chessclock
-    assert callable(chessclock), "The 'chessclock' function is not implemented."
+    from main import chessclock  # pylint: disable=import-outside-toplevel
+    assert callable(chessclock), 'The function chessclock is not implemented.'
