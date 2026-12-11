@@ -1,5 +1,9 @@
-# The test only checks if the function exists, not if it works correctly.
+"""Unit tests for the chess clock."""
+
 
 def test_chessclock_exists():
-    from main import chessclock
-    assert callable(chessclock), "The 'chessclock' function is not implemented."
+    """
+    The function chessclock exists. The test does not check if it works correctly.
+    """
+    from main import chessclock  # pylint: disable=import-outside-toplevel
+    assert callable(chessclock), 'The function chessclock is not implemented.'
